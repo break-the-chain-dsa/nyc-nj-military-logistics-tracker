@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it and link back to the canonical version."
+title: "NYC-Metro Military Supply Chain Tracker"
+authors:
+  - name: "Break the Chain (NYC DSA Anti-War Working Group)"
+date-released: "2026-06-09"
+url: "https://wecanbreakthechain.com/tracker/"
+license: CC0-1.0

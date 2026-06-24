@@ -1,0 +1,1117 @@
+{
+  "name": "NYC-Metro Military Supply Chain Tracker",
+  "canonical_url": "https://wecanbreakthechain.com/tracker/",
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "updated": "2026-06-09",
+  "count": 38,
+  "methodology": "Manual audit of public records, investigative reporting, and corporate disclosures. Only companies tied to an already-published source are included. Claims are attributed to their sources, not asserted by Break the Chain.",
+  "companies": [
+    {
+      "name": "Arkwin Industries, Inc.",
+      "slug": "arkwin-industries-inc",
+      "aliases": [],
+      "role": "Defense Contractor",
+      "location": "Long Island",
+      "sector": "Public Entanglement",
+      "summary": "Manufacturers hydraulics and fuel systems components in F-35 supply chain",
+      "evidence": [
+        "Manufacturers hydraulics and fuel systems components, noted in Ploughshares January 2025 report, \"Global Production of the Israeli F-351 Joint Strike Fighter\""
+      ],
+      "sources": [
+        {
+          "title": "Source",
+          "url": "https://ploughshares.ca/wp-content/uploads/2025/05/F35I-Report-Jan.25.pdf"
+        }
+      ],
+      "wikidata": "",
+      "ticker": "",
+      "official_site": "",
+      "profile_url": "https://wecanbreakthechain.com/companies/arkwin-industries-inc/"
+    },
+    {
+      "name": "Atlas Air",
+      "slug": "atlas-air",
+      "aliases": [],
+      "role": "Cargo Airline",
+      "location": "Westchester",
+      "sector": "Private Company",
+      "summary": "A privately owned US cargo and passenger charter airline that has transported weapons from the US to Israel during the Gaza genocide.",
+      "evidence": [
+        "AFSM determination: \"a privately owned US cargo and passenger charter airline that has transported weapons from the US to Israel during the Gaza genocide.\"",
+        "Documented at Israeli Nevatim Air Force base arriving from U.S. airbases (Dover, McGuire, Tinker)",
+        "Holds Department of Defense contracts for military cargo transport",
+        "Operates world's largest fleet of Boeing 747 freighter jets"
+      ],
+      "sources": [
+        {
+          "title": "AFSC",
+          "url": "https://investigate.afsc.org/company/atlas-air"
+        },
+        {
+          "title": "Mother Jones",
+          "url": "https://www.motherjones.com/politics/2024/08/the-activists-targeting-companies-that-make-money-from-israels-war-gaza-palestine-israel-atlas-air/"
+        }
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q757135",
+      "ticker": "",
+      "official_site": "https://www.atlasair.com",
+      "profile_url": "https://wecanbreakthechain.com/companies/atlas-air/"
+    },
+    {
+      "name": "BAE Systems Information and Electronic Systems Integration Inc.",
+      "slug": "bae-systems-information-and-electronic-systems-integration-inc",
+      "aliases": [],
+      "role": "Defense Contractor",
+      "location": "Long Island",
+      "sector": "Public Entanglement",
+      "summary": "Operating group within of BAE Systems Inc., the US subsidiary of BAE Systems plc",
+      "evidence": [
+        "Awarded federal contract for BAE Systems Selective Availability Anti-Spoofing Module (SAASM) Single Chip Modules (SCMs) involving Foreign Military Sales to Israel."
+      ],
+      "sources": [
+        {
+          "title": "Source",
+          "url": "https://www.war.gov/News/Contracts/Contract/Article/3678731/contracts-for-feb-15-2024/"
+        }
+      ],
+      "wikidata": "",
+      "ticker": "",
+      "official_site": "",
+      "profile_url": "https://wecanbreakthechain.com/companies/bae-systems-information-and-electronic-systems-integration-inc/"
+    },
+    {
+      "name": "Challenge Airlines",
+      "slug": "challenge-airlines",
+      "aliases": [
+        "Challenge Airlines (IL) Ltd.",
+        "Challenge Airlines (formerly CAL Cargo Airlines)"
+      ],
+      "role": "Logistics",
+      "location": "JFK Airport",
+      "sector": "Private Company",
+      "summary": "Israeli-Belgian cargo and charter carrier that has shipped arms and explosive material through JFK.",
+      "evidence": [
+        "Operated 6+ verified arms shipments between July 2-23, 2025",
+        "Flew 14 tons of nitrocellulose explosives to IMI Systems (May 2025) - largest single shipment of explosives through JFK",
+        "Regular flights include F-35 components, BRU-68 bomb release units from Lockheed Martin",
+        "Flights typically transit through Liège, Belgium before reaching Tel Aviv or Israeli air bases"
+      ],
+      "sources": [
+        {
+          "title": "The Ditch, 2025",
+          "url": "https://www.ontheditch.com/airline-under-department-of-transport-probe/"
+        },
+        {
+          "title": "The Ditch, 2024",
+          "url": "https://www.ontheditch.com/idf-explosives/"
+        },
+        {
+          "title": "The Intercept",
+          "url": "https://theintercept.com/2025/05/10/israel-weapons-explosives-jfk-airport/"
+        },
+        {
+          "title": "Mondoweiss",
+          "url": "https://mondoweiss.net/2025/09/exposing-jfk-airports-hidden-arms-pipeline-to-israel/"
+        },
+        {
+          "title": "RTBF",
+          "url": "https://www.rtbf.be/article/plus-de-70-tonnes-de-materiel-militaire-a-destination-d-israel-ont-transite-par-l-aeroport-de-bierset-depuis-le-7-octobre-11377657?ref=ontheditch.com"
+        }
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q1319103",
+      "ticker": "",
+      "official_site": "https://www.cal-cargo.com/",
+      "profile_url": "https://wecanbreakthechain.com/companies/challenge-airlines/"
+    },
+    {
+      "name": "Computech International, Inc.",
+      "slug": "computech-international-inc",
+      "aliases": [],
+      "role": "Defense Contractor",
+      "location": "Long Island",
+      "sector": "Public Entanglement",
+      "summary": "Designs and manufactures computing solutions, noted by Who Profits Research Center for supplying the Israeli Ministry of Defense",
+      "evidence": [
+        "Who Profits Research Center notes: \"The company is a supplier of advanced computer solutions for military and industrial purposes. The company's office in Israel is an authorized supplier of the Israeli Ministry of Defense and for the procurement delegation of the IMOD in New York. CTI provided the Israeli army with RVD dock for the military tactical vehicles. In 2012, the company, in partnership with the US-based company Black Diamond Advanced Technology, developed a portable command and control system for the Israeli army. The system includes a computer and a screen and became an essential part in the army's uniform. In 2019, CTI one three tenders to supply the Israeli army with new and upgraded computer and tablet systems.  As part of the tender, the company will also provide logistic maintenance.\""
+      ],
+      "sources": [
+        {
+          "title": "Source",
+          "url": "https://www.whoprofits.org/companies/company/7077?cti-computech-international"
+        }
+      ],
+      "wikidata": "",
+      "ticker": "",
+      "official_site": "",
+      "profile_url": "https://wecanbreakthechain.com/companies/computech-international-inc/"
+    },
+    {
+      "name": "Crye Precision",
+      "slug": "crye-precision",
+      "aliases": [
+        "Crye Precision LLC"
+      ],
+      "role": "Weapons Manufacturer",
+      "location": "Brooklyn",
+      "sector": "Public Entanglement",
+      "summary": "Manufacturers camouflage gear used by the IDF.",
+      "evidence": [
+        "Manufactures tactical protective equipment and camouflage gear.",
+        "Their product, MultiCam, is used by Agilite, an Israeli military contractor which advertises it's products being used by the Israeli Military.",
+        "Tenant at Brooklyn Navy Yard (NYC-owned, managed by BNYDC nonprofit)",
+        "Subject of protests alleging ties to Israeli military supply chain"
+      ],
+      "sources": [
+        {
+          "title": "The Prism",
+          "url": "https://prismreports.org/2026/03/19/brooklyn-navy-yard-crye-precision/"
+        },
+        {
+          "title": "Brooklyn Navy Yard",
+          "url": "https://brooklynnavyyard.org/tenants/crye-precision"
+        },
+        {
+          "title": "Brooklyn Paper",
+          "url": "https://www.brooklynpaper.com/arrests-protests-brooklyn-navy-yard/"
+        }
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q30297867",
+      "ticker": "",
+      "official_site": "https://www.cryeprecision.com",
+      "profile_url": "https://wecanbreakthechain.com/companies/crye-precision/"
+    },
+    {
+      "name": "Davis Aircraft Products Co. Inc.",
+      "slug": "davis-aircraft-products-co-inc",
+      "aliases": [],
+      "role": "Aircraft Components",
+      "location": "Long Island",
+      "sector": "Public Entanglement",
+      "summary": "Manufacturer and supplier of cargo restraints with contracts for foreign military sales to Israel",
+      "evidence": [
+        "Amendment to contract N68335-26-Q-1045 in support of CH-53K Foreign Military Sales Program Israel, Case IS-P-SCN."
+      ],
+      "sources": [
+        {
+          "title": "Source",
+          "url": "https://sam.gov/workspace/contract/opp/8614e3014b044792a3df3158f4765a38/view"
+        }
+      ],
+      "wikidata": "",
+      "ticker": "",
+      "official_site": "",
+      "profile_url": "https://wecanbreakthechain.com/companies/davis-aircraft-products-co-inc/"
+    },
+    {
+      "name": "DHL Global Forwarding",
+      "slug": "dhl-global-forwarding",
+      "aliases": [],
+      "role": "Logistics",
+      "location": "JFK Airport",
+      "sector": "Private Company",
+      "summary": "Global logistics and shipping company that shipped parts from Spain to Elbit Systems in 2025",
+      "evidence": [
+        "Shipped vehicle components from Spain to Elbit systems in 2025.",
+        "Ships to Israel and maintains offices in Israel, \"daily flight\" out of US in response to war (2023)"
+      ],
+      "sources": [
+        {
+          "title": "On the Ditch",
+          "url": "https://www.ontheditch.com/basque-company-sent-vehicle-parts/"
+        },
+        {
+          "title": "DHL",
+          "url": "https://www.dhl.com/us-en/home/global-forwarding/latest-news-and-webinars/middle-east-crisis-situation-updates.html"
+        },
+        {
+          "title": "Freightwaves",
+          "url": "https://www.freightwaves.com/news/war-increases-israels-demand-for-imports"
+        }
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q514108",
+      "ticker": "",
+      "official_site": "https://www.dhl.com/us-en/home/global-forwarding.html",
+      "profile_url": "https://wecanbreakthechain.com/companies/dhl-global-forwarding/"
+    },
+    {
+      "name": "DSV Air & Sea Inc.",
+      "slug": "dsv-air-and-sea-inc",
+      "aliases": [],
+      "role": "Logistics",
+      "location": "Newark / Jersey City",
+      "sector": "Private Company",
+      "summary": "\"DSV is the largest shipping and logistics company in the world, with a global network in over 90 countries, more than 3,000 branches worldwide, and approximately 160,000 employees.DSV Israel is the largest international shipping and logistics company in Israel, with over 70 years of experience, 14 branches and logistics centers across the country.\"",
+      "evidence": [
+        "Ships to Israel and maintains many offices in Israel"
+      ],
+      "sources": [
+        {
+          "title": "On the Ditch",
+          "url": "https://www.ontheditch.com/basque-company-sent-vehicle-parts/"
+        },
+        {
+          "title": "DSV",
+          "url": "https://www.dsv.com/en/countries/asia/israel"
+        },
+        {
+          "title": "DSV",
+          "url": "https://il.dsv.com/en/"
+        }
+      ],
+      "wikidata": "",
+      "ticker": "",
+      "official_site": "",
+      "profile_url": "https://wecanbreakthechain.com/companies/dsv-air-and-sea-inc/"
+    },
+    {
+      "name": "Easy Aerial",
+      "slug": "easy-aerial",
+      "aliases": [],
+      "role": "Drone Manufacturer",
+      "location": "Brooklyn Navy Yard",
+      "sector": "Public Entanglement",
+      "summary": "Manufacturer of drones used by Israeli military",
+      "evidence": [
+        "Headquarters in Brooklyn with offices in Gan HaShomron, Israel",
+        "Produces autonomous aerial and ground drones and related software",
+        "Has provided drone software to Elbit Systems since at least 2022",
+        "Tethered drones used for Israeli border monitoring",
+        "Increased deployment following October 7, 2023 attacks",
+        "Target of \"Demilitarize Brooklyn Navy Yard\" protests since September 2024"
+      ],
+      "sources": [
+        {
+          "title": "Source",
+          "url": "https://truthout.org/articles/anti-genocide-activists-target-israeli-drone-manufacturer-in-brooklyn/"
+        }
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q140158685",
+      "ticker": "",
+      "official_site": "https://www.easyaerial.com/",
+      "profile_url": "https://wecanbreakthechain.com/companies/easy-aerial/"
+    },
+    {
+      "name": "Elbit Systems",
+      "slug": "elbit-systems",
+      "aliases": [],
+      "role": "Defense Contractor",
+      "location": "JFK Airport",
+      "sector": "Public Entanglement",
+      "summary": "Israel based military systems manufacturer",
+      "evidence": [
+        "Israel's largest defense contractor with $25+ billion order backlog",
+        "Receives fuel-selector valves for aircraft via JFK shipments",
+        "Acquired IMI Systems (Israeli Military Industries) in 2018 for $500 million",
+        "Awarded $260 million contract for advanced airborne munitions (August 2025)",
+        "Develops drones, pilot helmet displays, cyber security systems, and ammunition"
+      ],
+      "sources": [
+        {
+          "title": "Elbit Systems",
+          "url": "https://www.elbitsystems.com/"
+        },
+        {
+          "title": "The Intercept",
+          "url": "https://theintercept.com/2025/05/10/israel-weapons-explosives-jfk-airport/"
+        }
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q1325369",
+      "ticker": "NASDAQ:ESLT",
+      "official_site": "https://www.elbitsystems.com/",
+      "profile_url": "https://wecanbreakthechain.com/companies/elbit-systems/"
+    },
+    {
+      "name": "FedEx",
+      "slug": "fedex",
+      "aliases": [],
+      "role": "Logistics",
+      "location": "JFK Airport",
+      "sector": "Private Company",
+      "summary": "Global shipping company that has transported military goods to Israel",
+      "evidence": [
+        "FedEx has transported military goods through JFK and through Irish airspace"
+      ],
+      "sources": [
+        {
+          "title": "The Intercept",
+          "url": "https://theintercept.com/2025/05/10/israel-weapons-explosives-jfk-airport/"
+        },
+        {
+          "title": "On the Ditch",
+          "url": "https://www.ontheditch.com/idf-munitions-yesterday/"
+        }
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q459477",
+      "ticker": "NYSE:FDX",
+      "official_site": "https://www.fedex.com/",
+      "profile_url": "https://wecanbreakthechain.com/companies/fedex/"
+    },
+    {
+      "name": "G&B Packing Company",
+      "slug": "gb-packing",
+      "aliases": [],
+      "role": "Defense Contractor",
+      "location": "Newark / Jersey City",
+      "sector": "Public Entanglement",
+      "summary": "Warehouse and packing company part of integrated weapons logistics network.",
+      "evidence": [
+        "Part of integrated logistics network with IFS and G&G Services",
+        "Inspects and packages military equipment at Jersey City warehouse",
+        "Loads equipment onto trucks for delivery to ports and airports",
+        "Companies appear to be owned and operated by the same people"
+      ],
+      "sources": [
+        {
+          "title": "Source",
+          "url": "https://www.dropsitenews.com/p/jersey-city-warehouse-israel-military-equipment-united-states-israeli-ministry-of-defense-interlogbal-forwarding-services"
+        }
+      ],
+      "wikidata": "",
+      "ticker": "",
+      "official_site": "",
+      "profile_url": "https://wecanbreakthechain.com/companies/gb-packing/"
+    },
+    {
+      "name": "G&G Services",
+      "slug": "gg-services",
+      "aliases": [],
+      "role": "Defense Contractor",
+      "location": "Newark / Jersey City",
+      "sector": "Public Entanglement",
+      "summary": "Transport company that is part of integrated weapons logistics network with sister companies IFS and G&B Packing.",
+      "evidence": [
+        "Companion company of G&B Packing Company and Interglobal Forwarding Services, Inc.",
+        "Licenses trucks to transport weapons passing through IFS-owned New Jersey warehouse at 1A Colony Road"
+      ],
+      "sources": [
+        {
+          "title": "Company website",
+          "url": "https://www.ggservicesinc.com/about-us/"
+        },
+        {
+          "title": "Dropsite News",
+          "url": "https://www.dropsitenews.com/p/jersey-city-warehouse-israel-military-equipment-united-states-israeli-ministry-of-defense-interlogbal-forwarding-services"
+        }
+      ],
+      "wikidata": "",
+      "ticker": "",
+      "official_site": "",
+      "profile_url": "https://wecanbreakthechain.com/companies/gg-services/"
+    },
+    {
+      "name": "GSE Dynamics, Inc.",
+      "slug": "g-s-e-dynamics-inc",
+      "aliases": [],
+      "role": "Defense Contractor",
+      "location": "Long Island",
+      "sector": "Public Entanglement",
+      "summary": "Manufactures military equipment and listed as a partner for Israeli aerospace company, Turbine Support International Ltd.",
+      "evidence": [
+        "Federal contract: ELEVATING MECHANISM NSN# 1015-01-392-6553. PART # 12937513 QUANTITY 138 EA BASE AND 138 EA OPTION AWARDED.",
+        "Federal contract: ELEVATING MECHANISM NSN# 1015-01-392-6553. PART # 12937513 QUANTITY 138 EA BASE AND 138 EA OPTION AWARDED. ; 8509946928!CYLINDER ASSEMBLY,R ; 8510916302!BRACKET,SLOS,RH ; 8506209341!DRIVE ASSEMBLY,DRUM ; 8511000185!CONTAINER,CARTRIDGE ; 8509823182!CYLINDER ASSEMBLY,R ; 8511343560!PLATE,BOMB EJECTOR ; 8509143571!LEG,MORTAR BIPOD ; 8507225114!DRIVE ASSEMBLY,DRUM ; 8511339289!CONTAINER,CARTRIDGE ; 8510531435!COVER ASSEMBLY,POWE ; 8511088626!CONTAINER,CARTRIDGE"
+      ],
+      "sources": [
+        {
+          "title": "Source",
+          "url": "https://tsi.co.il/"
+        }
+      ],
+      "wikidata": "",
+      "ticker": "",
+      "official_site": "",
+      "profile_url": "https://wecanbreakthechain.com/companies/g-s-e-dynamics-inc/"
+    },
+    {
+      "name": "GE Aviation Systems LLC",
+      "slug": "ge-aviation-systems-llc",
+      "aliases": [],
+      "role": "Aircraft Components",
+      "location": "Long Island",
+      "sector": "Public Entanglement",
+      "summary": "A multi-billion dollar company that provides the engines for war planes and ships that the Israel buys from US weapons manufacturers, such as Lockheed Martin and Boeing.",
+      "evidence": [
+        "Supplies engines for military jets/helicopters, including to Boeing and Lockheed Martin for F-15 and F-16 fighter jets, and Boeing AH-64 Apache helicopters used by the Israeli military.",
+        "Provide LM2500 gas turbines for missile ships used by the Israeli Navy"
+      ],
+      "sources": [
+        {
+          "title": "US govt contracts",
+          "url": "https://www.usaspending.gov/search?hash=63d8c4a53e68508ddc96132f08e79e18"
+        },
+        {
+          "title": "AFSC",
+          "url": "https://investigate.afsc.org/company/ge-aero"
+        },
+        {
+          "title": "Naval Technology",
+          "url": "https://www.naval-technology.com/projects/saar5/?cf-view"
+        },
+        {
+          "title": "GE site, F110 engine",
+          "url": "https://www.geaerospace.com/military-defense/engines/f110"
+        },
+        {
+          "title": "GE site, LM2500 engine",
+          "url": "https://www.geaerospace.com/military-defense/engines/lm2500-plus-g4"
+        },
+        {
+          "title": "Who Profits report",
+          "url": "https://www.whoprofits.org///writable/uploads/publications/1704198844_be4b3465011bcea6c0a0.pdf"
+        },
+        {
+          "title": "Who Profits GE summary",
+          "url": "https://www.whoprofits.org/companies/company/6337?general-electric"
+        },
+        {
+          "title": "Times of Israel",
+          "url": "https://www.timesofisrael.com/air-force-flying-ground-forces-commanders-over-strip-ahead-of-expected-offensive/"
+        }
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q5513253",
+      "ticker": "",
+      "official_site": "https://www.geaviationsystems.com",
+      "profile_url": "https://wecanbreakthechain.com/companies/ge-aviation-systems-llc/"
+    },
+    {
+      "name": "HEICO Corp.",
+      "slug": "heico-corp",
+      "aliases": [],
+      "role": "Defense Contractor",
+      "location": "Long Island",
+      "sector": "Public Entanglement",
+      "summary": "Subsidiary, Seal Dynamics manufactures parts for weapons and aircraft used by Israeli military",
+      "evidence": [
+        "Makes electrical components and replacement parts for weapons and aircrafts used by the Israeli military, like the AD-VP400KH battery."
+      ],
+      "sources": [
+        {
+          "title": "HEICO website battery info",
+          "url": "https://www.heico.com/hpg/8dff334955d0.php"
+        },
+        {
+          "title": "Corruption tracker",
+          "url": "https://corruption-tracker.org/blog/oil-powered-genocide-norways-ethical-investments-hypocrisy"
+        }
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q5629432",
+      "ticker": "NYSE:HEI",
+      "official_site": "https://www.heico.com",
+      "profile_url": "https://wecanbreakthechain.com/companies/heico-corp/"
+    },
+    {
+      "name": "IMI Systems",
+      "slug": "imi-systems",
+      "aliases": [],
+      "role": "Ammunition & Explosives",
+      "location": "JFK Airport",
+      "sector": "Public Entanglement",
+      "summary": "Israeli military recipient of nitrocellulose shipments through JFK.",
+      "evidence": [
+        "Recipient of 14 tons of nitrocellulose shipped through JFK"
+      ],
+      "sources": [
+        {
+          "title": "The Intercept",
+          "url": "https://theintercept.com/2025/05/10/israel-weapons-explosives-jfk-airport/"
+        },
+        {
+          "title": "Source",
+          "url": "https://www.sibat.mod.gov.il/Exhibitions/SINGAPOREAIRSHOW/Documents/imi.pdf"
+        }
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q1148423",
+      "ticker": "",
+      "official_site": "http://www.imisystems.com/",
+      "profile_url": "https://wecanbreakthechain.com/companies/imi-systems/"
+    },
+    {
+      "name": "Interglobal Forwarding Services",
+      "slug": "interglobal-forwarding",
+      "aliases": [
+        "Interglobal Forwarding Services (IFS)"
+      ],
+      "role": "Logistics",
+      "location": "Newark / Jersey City",
+      "sector": "Private Company",
+      "summary": "Major warehouse operator that ships military equipment to Israel",
+      "evidence": [
+        "Operates 125,000 sq ft warehouse in Jersey City",
+        "Handles contracts and coordination with Israeli Ministry of Defense",
+        "Processed ~878 tons of sea cargo and 263-525 tons of air cargo weekly (Jan-Aug 2025)",
+        "Warehouse handled 91% of Israel-bound sea exports of military gear not through U.S. military bases",
+        "Ships Merkava tank parts, F-16 parts, ammunition, armored vehicles",
+        "\"The transfer of thousands of tons of military gear to Israel is spearheaded by three overlapping Jersey-based companies—Interglobal Forwarding Services (IFS), G&B Packing Company, and G&G Services—which are all seemingly owned and operated by the same people\""
+      ],
+      "sources": [
+        {
+          "title": "Dropsite News",
+          "url": "https://www.dropsitenews.com/p/jersey-city-warehouse-israel-military-equipment-united-states-israeli-ministry-of-defense-interlogbal-forwarding-services"
+        },
+        {
+          "title": "Socialist Action",
+          "url": "https://socialistaction.org/2025/12/10/anti-genocide-activists-picket-largest-civilian-weapons-warehouse-for-the-israeli-militaryin-the-us-demand-arms-embargo/"
+        }
+      ],
+      "wikidata": "",
+      "ticker": "",
+      "official_site": "",
+      "profile_url": "https://wecanbreakthechain.com/companies/interglobal-forwarding/"
+    },
+    {
+      "name": "International Ordnance Technologies",
+      "slug": "international-ordnance-technologies",
+      "aliases": [],
+      "role": "Ammunition & Explosives",
+      "location": "Upstate New York",
+      "sector": "Public Entanglement",
+      "summary": "Sends M9 ammunition to Elbit Systems in Israel",
+      "evidence": [
+        "Sent 24 tonnes of M9 ammunition links to Elbit Systems plant in Israel",
+        "Israel Military Industries (IMI) is on the list under \"Customer Testimonials,\" where they thank their customers for \"support and loyalty\""
+      ],
+      "sources": [
+        {
+          "title": "On the Ditch",
+          "url": "https://www.ontheditch.com/nazi-linked-company/"
+        },
+        {
+          "title": "Dropsite News",
+          "url": "https://www.dropsitenews.com/p/unrwa-warns-israel-massacres-gaza-city-trump-war-drug-cartels"
+        },
+        {
+          "title": "Company Website",
+          "url": "https://www.iotusa.net/customertestimon.html"
+        }
+      ],
+      "wikidata": "",
+      "ticker": "",
+      "official_site": "",
+      "profile_url": "https://wecanbreakthechain.com/companies/international-ordnance-technologies/"
+    },
+    {
+      "name": "JAS Forwarding",
+      "slug": "jas-forwarding",
+      "aliases": [],
+      "role": "Logistics",
+      "location": "JFK Airport",
+      "sector": "Private Company",
+      "summary": "Freight forwarding company that asked Challenge Airlines to prioritize delivery of exploding bridge wire detonators to Israeli defense contractor PLASAN in December 2023.",
+      "evidence": [
+        "On 10 December 2023, a senior executive at JAS Freight Forwarding’s New York branch emailed Challenge Airlines, asking it to urgently assist with the delivery of 50 PETN-containing Teledyne RP-87 exploding bridge wire detonators."
+      ],
+      "sources": [
+        {
+          "title": "On the Ditch",
+          "url": "https://www.ontheditch.com/israeli-government-asked-airline/"
+        },
+        {
+          "title": "Noria Research",
+          "url": "https://noria-research.com/mena/capital-and-genocide-in-the-21st-century/"
+        }
+      ],
+      "wikidata": "",
+      "ticker": "",
+      "official_site": "",
+      "profile_url": "https://wecanbreakthechain.com/companies/jas-forwarding/"
+    },
+    {
+      "name": "Kalitta Air LLC",
+      "slug": "kalitta-air-llc",
+      "aliases": [],
+      "role": "Cargo Airline",
+      "location": "JFK Airport",
+      "sector": "Private Company",
+      "summary": "US cargo airline that has transported weapons from the US to Israel during the Gaza genocide.",
+      "evidence": [
+        "Operated cargo flights to Nevatim Air Force Base"
+      ],
+      "sources": [
+        {
+          "title": "AFSC",
+          "url": "https://investigate.afsc.org/company/kalitta-air"
+        },
+        {
+          "title": "Haaretz",
+          "url": "https://www.haaretz.com/israel-news/security-aviation/2024-03-07/ty-article/.premium/open-source-intelligence-reveals-the-unprecedented-extent-of-u-s-arms-airlifts-to-israel/0000018e-1976-d021-adef-9f77c76c0000"
+        }
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q1368443",
+      "ticker": "",
+      "official_site": "https://www.kalittaair.com",
+      "profile_url": "https://wecanbreakthechain.com/companies/kalitta-air-llc/"
+    },
+    {
+      "name": "L3Harris Technologies, Inc.",
+      "slug": "l3harris-technologies-inc",
+      "aliases": [],
+      "role": "Defense Contractor",
+      "location": "Upstate New York",
+      "sector": "Public Entanglement",
+      "summary": "L3Harris manufactures components that are integrated into multiple weapons systems used by the Israeli military in Gaza, including Boeing's JDAM kits, Lockheed Martin’s F-35 warplane, Northrop Grumman's Sa’ar 5 warships, ThyssenKrupp's Sa’ar 6 warships, and Israel's Merkava battle tanks.\"",
+      "evidence": [
+        "On AFSC BDS Divestment shortlist",
+        "Major manufacturer of weapons components used by Israeli military"
+      ],
+      "sources": [
+        {
+          "title": "L3 Harris",
+          "url": "https://www.l3harris.com/newsroom/press-release/2025/10/l3harris-and-IAI-jointly-pursue-israeli-program"
+        },
+        {
+          "title": "AFSC",
+          "url": "https://investigate.afsc.org/company/l3harris-technologies"
+        },
+        {
+          "title": "AFSC",
+          "url": "https://afsc.org/gaza-genocide-companies"
+        }
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q30291091",
+      "ticker": "NYSE:LHX",
+      "official_site": "https://www.l3harris.com",
+      "profile_url": "https://wecanbreakthechain.com/companies/l3harris-technologies-inc/"
+    },
+    {
+      "name": "Lockheed Martin",
+      "slug": "lockheed-martin",
+      "aliases": [
+        "Lockheed Martin CORP",
+        "Lockheed Martin Corporation"
+      ],
+      "role": "Defense Contractor",
+      "location": "Manhattan",
+      "sector": "Public Entanglement",
+      "summary": "The world’s largest military company which manufactures weapons that are routinely used by the Israeli military against Palestinian civilians.",
+      "evidence": [
+        "Lockheed Martin supplies the Israeli government with a wide variety of weapons, including fighter jets, attack helicopters, and missiles",
+        "Ships BRU-68 bomb release units for F-35 fighter jets (347kg shipment July 16, 2025) and structural aircraft parts and missile-launcher mounts shipped by Challenge Airlines via JFK",
+        "Regular shipments to Israeli air bases via JFK"
+      ],
+      "sources": [
+        {
+          "title": "Lockheed Martin",
+          "url": "https://www.lockheedmartin.com/en-il/who-we-are.html"
+        },
+        {
+          "title": "AFSC",
+          "url": "https://investigate.afsc.org/company/lockheed-martin"
+        },
+        {
+          "title": "Mondoweiss",
+          "url": "https://mondoweiss.net/2025/09/exposing-jfk-airports-hidden-arms-pipeline-to-israel/"
+        }
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q7240",
+      "ticker": "NYSE:LMT",
+      "official_site": "https://www.lockheedmartin.com",
+      "profile_url": "https://wecanbreakthechain.com/companies/lockheed-martin/"
+    },
+    {
+      "name": "Maersk",
+      "slug": "maersk",
+      "aliases": [],
+      "role": "Logistics",
+      "location": "Port Elizabeth",
+      "sector": "Private Company",
+      "summary": "Maersk transports military equipment around the world, supplying Isreal with vehicles, arms, and parts that they use to attack Lebanon and Iran, and commit genocide in Palestine.",
+      "evidence": [
+        "Maersk is the prime contractor globally for transporting parts for F35 fighter jets, the jets that are being used by Israel to attack Palestine and other countries.  They have claimed that they no longer supply logistics support to violent settlers in the West Bank, but their links to the Israeli government and their supplying military equipment to the IDF means that this is functionally false."
+      ],
+      "sources": [
+        {
+          "title": "Maersk webstite",
+          "url": "https://www.maersk.com/news/articles/2025/03/18/maersk-statement-on-military-related-cargo-shipments"
+        }
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q18224",
+      "ticker": "CPH:MAERSK.B",
+      "official_site": "https://www.maersk.com/",
+      "profile_url": "https://wecanbreakthechain.com/companies/maersk/"
+    },
+    {
+      "name": "Mil-Spec Industries, Corp.",
+      "slug": "mil-spec-industries-corp",
+      "aliases": [],
+      "role": "Defense Contractor",
+      "location": "Long Island",
+      "sector": "Public Entanglement",
+      "summary": "Manufacturer and supplier of defense, aerospace, and commercial industries excluded on two investment exclusion lists for cluster munitions and landmines.",
+      "evidence": [
+        "Included in Jyske Bank investment inclusion list for controversial weapons: \"cluster weapons\" and \"landmines\"",
+        "Included in Sydinvest 12/31/2023 investment inclusion list for \"cluster bombs\" and \"landmines\"",
+        "Registered a \"commercial software called Truster, which was designed in Israel but registered through an American company\" (Mil Spec Industries)"
+      ],
+      "sources": [
+        {
+          "title": "BankTrack exclusion list",
+          "url": "https://www.banktrack.org/download/exclusion_list_9/20220519exclusionlist_uk.pdf"
+        },
+        {
+          "title": "Sydinvest exclusion list",
+          "url": "https://www.sydinvest.com/about-us/ethical-investment/sydinvest-exclusion-list"
+        },
+        {
+          "title": "Source",
+          "url": "https://www.iconeye.com/back-issues/the-lie-detector-test-deyan-sudjic"
+        }
+      ],
+      "wikidata": "",
+      "ticker": "",
+      "official_site": "",
+      "profile_url": "https://wecanbreakthechain.com/companies/mil-spec-industries-corp/"
+    },
+    {
+      "name": "Mod-A-Can Inc.",
+      "slug": "mod-a-can-inc",
+      "aliases": [],
+      "role": "Defense Contractor",
+      "location": "Long Island",
+      "sector": "Public Entanglement",
+      "summary": "Mod-A-Can makes parts for Lockheed Martin's C-130J planes, of which Israel has seven. These are transport planes which are used to transport supplies and troops for the IDF.",
+      "evidence": [
+        "Mod-A-Can makes parts for Lockheed Martin's C-130J planes; Israel has purchased seven from 2014 - 2019. These are transport planes which are used to transport supplies and troops for the IDF."
+      ],
+      "sources": [
+        {
+          "title": "Source",
+          "url": "https://www.airforce-technology.com/news/israel-air-force-super-hercules-c-130j/?cf-view&cf-closed"
+        }
+      ],
+      "wikidata": "",
+      "ticker": "",
+      "official_site": "",
+      "profile_url": "https://wecanbreakthechain.com/companies/mod-a-can-inc/"
+    },
+    {
+      "name": "Ontic Engineering & Manufacturing, Inc.",
+      "slug": "ontic-engineering-and-manufacturing-inc",
+      "aliases": [],
+      "role": "Defense Contractor",
+      "location": "Long Island",
+      "sector": "Public Entanglement",
+      "summary": "Manufacturer of military equipment parts exported to Israel in 2023",
+      "evidence": [
+        "2023 UK export license for military guidance/navigation equipment to Israel",
+        "Ontic has bought original manufacture rights (OEM) on a ton of legacy spare parts for a ton of combat planes that the IDF uses"
+      ],
+      "sources": [
+        {
+          "title": "CAAT",
+          "url": "https://caat.org.uk/data/exports-uk/licence-list?region=Israel&company=Ontic&date_from=2021"
+        },
+        {
+          "title": "CAAT",
+          "url": "https://caat.org.uk/data/countries/israel/mapped-all-the-uk-companies-manufacturing-components-for-israels-f35-combat-aircraft"
+        }
+      ],
+      "wikidata": "",
+      "ticker": "",
+      "official_site": "",
+      "profile_url": "https://wecanbreakthechain.com/companies/ontic-engineering-and-manufacturing-inc/"
+    },
+    {
+      "name": "Parker-Hannifin Corporation",
+      "slug": "parker-hannifin-corporation",
+      "aliases": [],
+      "role": "Defense Contractor",
+      "location": "Long Island",
+      "sector": "Public Entanglement",
+      "summary": "Manufacturers components used in F-35 fighter jets and sole approved source for parts in FMS sales to Israel.",
+      "evidence": [
+        "The US Defense Logistics Agency processed Foreign Military Sales (FMS) procurement for Israel MOD, identifying Parker-Hannifin as the sole approved source for parts.",
+        "Parker-Hannifin provides components used in the Lockheed Martin F-35 fighter jets, maintains office in Israel.",
+        "Targeted by Palestine Action Scotland"
+      ],
+      "sources": [
+        {
+          "title": "FMS Procurement",
+          "url": "https://app.govly.com/public/opportunities/16539368"
+        },
+        {
+          "title": "The National",
+          "url": "https://www.thenational.scot/news/24853243.glasgow-parker-hannifin-factory-targeted-gaza-protest/"
+        }
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q1470619",
+      "ticker": "NYSE:PH",
+      "official_site": "https://www.parker.com/",
+      "profile_url": "https://wecanbreakthechain.com/companies/parker-hannifin-corporation/"
+    },
+    {
+      "name": "Pioneer Industries, Inc.",
+      "slug": "pioneer-industries-inc",
+      "aliases": [],
+      "role": "Defense Contractor",
+      "location": "Long Island",
+      "sector": "Public Entanglement",
+      "summary": "Distributes weapons and aerospace industry parts",
+      "evidence": [
+        "Attended Defense.Tech Expo in Tel Aviv in February 2026 as company \"enters into the Israeli Defense market\""
+      ],
+      "sources": [
+        {
+          "title": "Press release",
+          "url": "https://www.pioneerspares.com/on-site-at-israels-defense-tech-expo/"
+        },
+        {
+          "title": "LinkedIn",
+          "url": "https://www.linkedin.com/posts/pioneer-industries-llc_pioneer-had-the-privilege-of-attending-the-activity-7432418794989559808-wMnC"
+        }
+      ],
+      "wikidata": "",
+      "ticker": "",
+      "official_site": "",
+      "profile_url": "https://wecanbreakthechain.com/companies/pioneer-industries-inc/"
+    },
+    {
+      "name": "Rockwell Collins",
+      "slug": "rockwell-collins-2018-acquired-by-utc-and-is-now-a-part-of-rtx-raytheon",
+      "aliases": [],
+      "role": "Aircraft Components",
+      "location": "Long Island",
+      "sector": "Public Entanglement",
+      "summary": "Jointly owns subsidiary with Elbit Systems which manufactures Israeli military.equipment",
+      "evidence": [
+        "Jointly owns subsidiary RCEVS with Elbit Systems that manufactures Helmet Mounted Systems for Israeli military."
+      ],
+      "sources": [
+        {
+          "title": "RTX",
+          "url": "https://www.rtx.com/news/news-center/2025/12/12/collins-elbit-vision-systems-zero-g-helmet-mounted-display-system-achieves-key-milestone"
+        },
+        {
+          "title": "Elbit Systems",
+          "url": "https://www.elbitsystems.com/air-space/aircraft-systems/helmet-mounted-display"
+        },
+        {
+          "title": "Military Embedded",
+          "url": "https://vita.militaryembedded.com/4504-rockwell-display-system-software-integration/"
+        }
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q461210",
+      "ticker": "",
+      "official_site": "https://www.rockwellcollins.com/",
+      "profile_url": "https://wecanbreakthechain.com/companies/rockwell-collins-2018-acquired-by-utc-and-is-now-a-part-of-rtx-raytheon/"
+    },
+    {
+      "name": "The Boeing Company",
+      "slug": "the-boeing-company",
+      "aliases": [],
+      "role": "Defense Contractor",
+      "location": "Manhattan",
+      "sector": "Public Entanglement",
+      "summary": "Manufactures weapons systems used extensively in Israeli attacks on Gaza and Lebanon, including in 2023.",
+      "evidence": [
+        "December 2025 Air Force contract involves Foreign Military Sales to Israel in the amount of $840,000,000",
+        "2026: $289 million contract with Israel for 5000 smart bombs",
+        "\"Boeing manufactures F-15 fighter jets and Apache AH-64 attack helicopters, which the Israeli Air Force has used extensively in all of its attacks on Gaza and Lebanon, including in 2023.\"",
+        "\"Boeing manufactures the Joint Direct Attack Munition (JDAM) kits, which convert unguided bombs of the MK-80 series, made by General Dynamics (see below), into guided munitions. Israel has been using these bombs extensively, including in:\"",
+        "\"Boeing made the most missiles and munitions delivered to Israel of any U.S. company from 2021-2023\""
+      ],
+      "sources": [
+        {
+          "title": "AFSC",
+          "url": "https://afsc.org/gaza-genocide-companies"
+        },
+        {
+          "title": "AFSC",
+          "url": "https://investigate.afsc.org/company/boeing"
+        },
+        {
+          "title": "CAAT",
+          "url": "https://caat.org.uk/data/companies/boeing/"
+        },
+        {
+          "title": "Boeing",
+          "url": "https://www.boeing.com/features/2026/05/boeing-delivers-first-kc-46-to-the-israel-air-force"
+        },
+        {
+          "title": "War.gov",
+          "url": "https://www.war.gov/News/Contracts/Contract/Article/4368246/contracts-for-dec-29-2025/"
+        },
+        {
+          "title": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/boeing-signs-289-million-israel-contract-5000-smart-bombs-bloomberg-news-reports-2026-03-10/"
+        },
+        {
+          "title": "KUOW",
+          "url": "https://www.kuow.org/stories/graphic-boeing-was-top-us-manufacturer-of-missiles-and-munitions-delivered-to-Israel"
+        }
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q66",
+      "ticker": "NYSE:BA",
+      "official_site": "https://www.boeing.com",
+      "profile_url": "https://wecanbreakthechain.com/companies/the-boeing-company/"
+    },
+    {
+      "name": "TTM Technologies",
+      "slug": "ttm-technologies",
+      "aliases": [
+        "Ttm Technologies, INC."
+      ],
+      "role": "Defense Contractor",
+      "location": "Upstate New York",
+      "sector": "Public Entanglement",
+      "summary": "\"Real-time\" high-resolution surveillance technology/high-technology electronic systems for military and commercial applications",
+      "evidence": [
+        "Telephonics awarded $5.3M contract to provide AN/UPX-44A Identification Friend or Foe Interrogator to Israeli navy, \"a command and control battle management system with unprecedented surveillance capability\" in 2013 \"including integration and sustainment support.\"",
+        "Documented export of circuit boards for israeli fighter jets and bomb systems, including through Elbit systems"
+      ],
+      "sources": [
+        {
+          "title": "Telephonics internal web press release",
+          "url": "https://www.telephonics.com/press/telephonics-corporation-awarded-contract-from-israel-for-an-upx-44a-identification-friend-or-foe-systems"
+        },
+        {
+          "title": "Supported by",
+          "url": "https://www.naval-technology.com/news/newsisrael-navy-orders-identification-friend-or-foe-systems-telephonics/"
+        },
+        {
+          "title": "Source",
+          "url": "https://www.airport-technology.com/contractors/traffic/telephonics/"
+        },
+        {
+          "title": "The Abolitionary",
+          "url": "https://theabolitionary.ca/2024/02/29/further-to-the-blockade-of-ttm-technologies-exporter-of-military-circuit-boards-to-israel/"
+        },
+        {
+          "title": "World Beyond War",
+          "url": "https://worldbeyondwar.org/hundreds-block-entrance-to-ontario-factory-that-provides-circuit-boards-to-israeli-military/"
+        }
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q123269714",
+      "ticker": "NASDAQ:TTMI",
+      "official_site": "https://www.ttm.com/",
+      "profile_url": "https://wecanbreakthechain.com/companies/ttm-technologies/"
+    },
+    {
+      "name": "Ultra Electronics Holding PLC",
+      "slug": "ultra-electronics-holding-plc",
+      "aliases": [],
+      "role": "Defense Contractor",
+      "location": "Long Island",
+      "sector": "Public Entanglement",
+      "summary": "Part of supply chain for Lockheed Martin F-35s",
+      "evidence": [
+        "Part of supply chain for Lockheed Martin F-35s",
+        "Has jointly worked with Israeli arms manufacturer Rafael",
+        "Has applied for numerous UK military export licenses to Israel."
+      ],
+      "sources": [
+        {
+          "title": "CAAT",
+          "url": "https://caat.org.uk/data/companies/ultra-electronics/"
+        },
+        {
+          "title": "The Independent",
+          "url": "https://www.independent.co.uk/news/uk/home-news/israel-gaza-uk-arms-exports-airstrikes-b1851734.html"
+        },
+        {
+          "title": "Palestine Solidarity Campaign",
+          "url": "https://palestinecampaign.org/psc-company/ultra-electronics/"
+        },
+        {
+          "title": "Rafael",
+          "url": "https://www.flightglobal.com/fixed-wing/2004/08/rafael-teams-with-ultra-for-raf/"
+        }
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q7880445",
+      "ticker": "",
+      "official_site": "https://www.ultra.group/",
+      "profile_url": "https://wecanbreakthechain.com/companies/ultra-electronics-holding-plc/"
+    },
+    {
+      "name": "United Airlines",
+      "slug": "united-airlines",
+      "aliases": [],
+      "role": "Cargo Airline",
+      "location": "JFK Airport",
+      "sector": "Private Company",
+      "summary": "United Airlines has transported ammunition handling systems to Israel",
+      "evidence": [
+        "United Airlines has transported ammunition handling systems to Israel which are typically used in the turrets for armoured personnel carriers."
+      ],
+      "sources": [
+        {
+          "title": "Source",
+          "url": "https://ontheditch.com/united-airlines-illegally-transported"
+        }
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q174769",
+      "ticker": "NASDAQ:UAL",
+      "official_site": "https://www.united.com",
+      "profile_url": "https://wecanbreakthechain.com/companies/united-airlines/"
+    },
+    {
+      "name": "Wieland Group",
+      "slug": "wieland-group",
+      "aliases": [],
+      "role": "Logistics",
+      "location": "Upstate New York",
+      "sector": "Private Company",
+      "summary": "Wieland Group's Buffalo based manufacturing facility is sending more than 162 tonnes of brass ammunition cartridge cases to an Elbit Systems-owned munitions plant in Ramat Hasharon. Elbit Systems is an Israel-based defense contractor.",
+      "evidence": [
+        "Wieland Group sent 222 tonnes of brass ammunition cartridge cases to an Elbit arms manufacturing factory in Israel."
+      ],
+      "sources": [
+        {
+          "title": "Source",
+          "url": "https://www.ontheditch.com/largest-shipment/"
+        }
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q1489536",
+      "ticker": "",
+      "official_site": "https://www.wieland.com",
+      "profile_url": "https://wecanbreakthechain.com/companies/wieland-group/"
+    },
+    {
+      "name": "Yonir Technologies, Inc.",
+      "slug": "yonir-technologies-inc",
+      "aliases": [],
+      "role": "Defense Contractor",
+      "location": "Westchester",
+      "sector": "Public Entanglement",
+      "summary": "Yonir Technologies is an Israeli based company which sells their products and/or services directly the the Israeli Ministry of Defense",
+      "evidence": [
+        "US Site mentions \"Since 1984 Yonir Technologies, Inc. has provided military aircraft parts and support to a large range of domestic and foreign clients.\"",
+        "Israeli site lists Israeli Ministry Of Defense as a customer"
+      ],
+      "sources": [
+        {
+          "title": "Source",
+          "url": "https://www.yonir.com/products/"
+        },
+        {
+          "title": "Source",
+          "url": "https://yonir.co.il/product-development/"
+        }
+      ],
+      "wikidata": "",
+      "ticker": "",
+      "official_site": "",
+      "profile_url": "https://wecanbreakthechain.com/companies/yonir-technologies-inc/"
+    },
+    {
+      "name": "ZIM Integrated Shipping",
+      "slug": "zim-shipping",
+      "aliases": [],
+      "role": "Logistics",
+      "location": "Port Elizabeth",
+      "sector": "Private Company",
+      "summary": "Israeli shipping company ZIM is a well known provider of services for the Israeli Ministry of Defense. As recently as 2023, ZIM came under scrutiny for violating the Belgian government's bans on armament shipments to Israel.",
+      "evidence": [
+        "The Israeli shipping company ZIM came under scrutiny in late 2023 after investigations by Peace Action and International Peace Information Service (IPIS) revealed that it transported as much as 246 tons of munitions from Hamburg"
+      ],
+      "sources": [
+        {
+          "title": "Source",
+          "url": "https://www.business-humanrights.org/en/latest-news/leading-ngo-coalition-takes-israeli-shipping-company-zim-to-court-for-illegal-weapon-transfer/"
+        }
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q203386",
+      "ticker": "NYSE:ZIM",
+      "official_site": "https://www.zim.com/",
+      "profile_url": "https://wecanbreakthechain.com/companies/zim-shipping/"
+    }
+  ]
+}

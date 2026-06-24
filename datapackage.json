@@ -1,0 +1,78 @@
+{
+  "name": "nyc-nj-military-logistics-tracker",
+  "title": "NYC-Metro Military Supply Chain Tracker",
+  "description": "Audited, individually-sourced companies in the NY-NJ military supply chain.",
+  "homepage": "https://wecanbreakthechain.com/tracker/",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "title": "CC0 1.0 Public Domain Dedication"
+    }
+  ],
+  "version": "2026-06-09",
+  "resources": [
+    {
+      "name": "companies",
+      "path": "companies.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "slug",
+            "type": "string"
+          },
+          {
+            "name": "aliases",
+            "type": "string"
+          },
+          {
+            "name": "role",
+            "type": "string"
+          },
+          {
+            "name": "location",
+            "type": "string"
+          },
+          {
+            "name": "sector",
+            "type": "string"
+          },
+          {
+            "name": "summary",
+            "type": "string"
+          },
+          {
+            "name": "evidence",
+            "type": "string"
+          },
+          {
+            "name": "sources",
+            "type": "string"
+          },
+          {
+            "name": "wikidata",
+            "type": "string"
+          },
+          {
+            "name": "ticker",
+            "type": "string"
+          },
+          {
+            "name": "official_site",
+            "type": "string"
+          },
+          {
+            "name": "profile_url",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}
