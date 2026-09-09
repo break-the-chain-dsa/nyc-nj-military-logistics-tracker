@@ -2,8 +2,8 @@
   "name": "NYC-Metro Military Supply Chain Tracker",
   "canonical_url": "https://wecanbreakthechain.com/tracker/",
   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "updated": "2026-06-09",
-  "count": 38,
+  "updated": "2026-08-29",
+  "count": 39,
   "methodology": "Manual audit of public records, investigative reporting, and corporate disclosures. Only companies tied to an already-published source are included. Claims are attributed to their sources, not asserted by Break the Chain.",
   "companies": [
     {
@@ -201,6 +201,32 @@
       "ticker": "",
       "official_site": "",
       "profile_url": "https://wecanbreakthechain.com/companies/davis-aircraft-products-co-inc/"
+    },
+    {
+      "name": "Delta Air Lines",
+      "slug": "delta-air-lines",
+      "aliases": [
+        "Delta Airlines",
+        "Delta"
+      ],
+      "role": "Cargo Airline",
+      "location": "JFK Airport",
+      "sector": "Private Company",
+      "summary": "Delta Air Lines has carried munitions and F-35 combat jet components bound for Israel, including on flights that transited Irish airspace without the legally required ministerial permission.",
+      "evidence": [
+        "The Ditch (2 October 2024) documented at least four Delta flights in September 2023 and June 2024 carrying munitions and F-35 components — including Lockheed Martin and IMI Systems parts — from Dallas to Tel Aviv via Frankfurt, transiting Irish airspace without transport-minister permission, a criminal offence under Irish law.",
+        "Micheál Martin responded to the reporting that airlines are \"not allowed to fly through Irish airspace if you violate the basic rules,\" saying he was open to banning airlines that have broken Irish law."
+      ],
+      "sources": [
+        {
+          "title": "The Ditch",
+          "url": "https://www.ontheditch.com/two-more-airlines/"
+        }
+      ],
+      "wikidata": "https://www.wikidata.org/wiki/Q188920",
+      "ticker": "NYSE:DAL",
+      "official_site": "https://www.delta.com/",
+      "profile_url": "https://wecanbreakthechain.com/companies/delta-air-lines/"
     },
     {
       "name": "DHL Global Forwarding",
@@ -713,7 +739,7 @@
       "role": "Logistics",
       "location": "Port Elizabeth",
       "sector": "Private Company",
-      "summary": "Maersk transports military equipment around the world, supplying Isreal with vehicles, arms, and parts that they use to attack Lebanon and Iran, and commit genocide in Palestine.",
+      "summary": "Maersk transports military equipment around the world, supplying Israel with vehicles, arms, and parts that they use to attack Lebanon and Iran, and commit genocide in Palestine.",
       "evidence": [
         "Maersk is the prime contractor globally for transporting parts for F35 fighter jets, the jets that are being used by Israel to attack Palestine and other countries.  They have claimed that they no longer supply logistics support to violent settlers in the West Bank, but their links to the Israeli government and their supplying military equipment to the IDF means that this is functionally false."
       ],
