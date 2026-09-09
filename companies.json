@@ -2,7 +2,7 @@
   "name": "NYC-Metro Military Supply Chain Tracker",
   "canonical_url": "https://wecanbreakthechain.com/tracker/",
   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "updated": "2026-08-29",
+  "updated": "2026-09-09",
   "count": 39,
   "methodology": "Manual audit of public records, investigative reporting, and corporate disclosures. Only companies tied to an already-published source are included. Claims are attributed to their sources, not asserted by Break the Chain.",
   "companies": [
@@ -1051,15 +1051,26 @@
       "slug": "united-airlines",
       "aliases": [],
       "role": "Cargo Airline",
-      "location": "JFK Airport",
+      "location": "Newark / Jersey City",
       "sector": "Private Company",
-      "summary": "United Airlines has transported ammunition handling systems to Israel",
+      "summary": "United Airlines carried at least 2,761 military cargo shipments to Israel on passenger flights, nearly all of them out of Newark Liberty International Airport, between July 2025 and February 2026, according to a September 2026 report by the Movement Research Unit, the Palestinian Youth Movement, People's Embargo for Palestine and the Democratic Socialists of America.",
       "evidence": [
-        "United Airlines has transported ammunition handling systems to Israel which are typically used in the turrets for armoured personnel carriers."
+        "United Airlines has transported ammunition handling systems to Israel which are typically used in the turrets for armoured personnel carriers.",
+        "At least 2,761 Israel-bound military cargo shipments moved on United Airlines flights between 24 July 2025 and 27 February 2026: 2,070 to Elbit Systems and its subsidiaries, 414 to Hatzor Airbase, 135 to Nevatim Airbase, which is home to Israel's entire F-35I fleet, 78 to Lockheed Martin Israel and 64 to the Israeli Ministry of Defense.",
+        "All but 45 of those shipments left the United States from Newark Liberty International Airport, on scheduled passenger flights: 1,646 shipments over 73 flights of UA90 and 919 over 55 flights of UA84. In a sample of 546 shipments from July to October 2025 the reported contents included COAPS commander panoramic sights and Modular Gunner Sights for the Merkava tank, ammunition handling systems, Gunner Display Units, and BRU-68 bomb release units and other F-35 parts. The report notes that only that July to October 2025 sample had its contents analyzed.",
+        "United suspended its United States to Israel flights after the U.S.-Israel war on Iran began on 28 February 2026, and during the suspension United air waybills for Elbit-bound cargo left JFK on Arkia Israeli Airlines flights. United resumed the Newark to Ben Gurion route on 8 September 2026 and is set to carry five shipments to Elbit Systems and its subsidiaries on passenger flight UA90 out of Newark on 9 September 2026."
       ],
       "sources": [
         {
-          "title": "Source",
+          "title": "The Role of United Airlines in Military Cargo Shipments to Israel (Movement Research Unit, Palestinian Youth Movement, People's Embargo for Palestine and the Democratic Socialists of America, 9 September 2026)",
+          "url": "https://www.embargoforpalestine.com/s/Role-United-Airlines-Military-Cargo-Shipments-Israel.pdf"
+        },
+        {
+          "title": "Noah Hurowitz, \"United Airlines Ships War Materiel to Israel Aboard Passenger Flights\", The Intercept, 9 September 2026",
+          "url": "https://theintercept.com/2026/09/09/united-airlines-flights-israel-weapons-hardware-transport/"
+        },
+        {
+          "title": "United Airlines illegally transported weapons system through Irish airspace – cargo mostly funded by US (The Ditch, 7 August 2025)",
           "url": "https://ontheditch.com/united-airlines-illegally-transported"
         }
       ],
